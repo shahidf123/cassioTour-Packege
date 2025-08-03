@@ -1,0 +1,271 @@
+.service-list-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.swiper-wrapper {
+    display: flex;
+    transition: transform 0.3s ease;
+}
+
+.swiper-slide {
+    flex-shrink: 0;
+    width: 437px; /* Match your provided width */
+    margin-right: 20px; /* Match your provided margin */
+    box-sizing: border-box;
+}
+
+.services-item {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.featured-image img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.featured-image img:hover {
+    transform: scale(1.05);
+}
+
+.content-item {
+    padding: 15px;
+}
+
+.content-item h3.title {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.content-item .cate ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+}
+
+.content-item .cate li {
+    margin-right: 10px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background: #ccc;
+    margin: 0 5px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.swiper-pagination-bullet-active {
+    background: #01732c; /* Match category color */
+}
+
+.st-button-prev,
+.st-button-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+}
+
+.st-button-prev {
+    left: 10px;
+}
+
+.st-button-next {
+    right: 10px;
+}
+
+.stt-icon {
+    font-size: 16px;
+}
+
+
+
+/* General Styling for the Accordion */
+.accordion.faq.style1 {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+/* Accordion Item Styling */
+.accordion-item {
+    margin-bottom: 10px;
+    border: none;
+}
+
+/* Accordion Header */
+.accordion-header {
+    margin: 0;
+}
+
+/* Accordion Button */
+.accordion-button {
+    background-color: #f8f9fa;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.accordion-button:hover {
+    background-color: #e2e6ea;
+}
+
+/* Active Button */
+.accordion-button:not(.collapsed) {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Accordion Collapse */
+.accordion-collapse {
+    padding: 10px 15px;
+    border-top: 1px solid #ddd;
+    background-color: #f9f9f9;
+    display: none; /* Hidden by default */
+}
+
+/* Accordion Body */
+.accordion-body {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+
+/*global corporate tour - about us */
+/* Container styling */
+.e-grid.e-con-boxed.e-con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+/* Inner container styling */
+.e-con-inner {
+    text-align: center;
+    padding: 10px;
+}
+
+/* Heading styling */
+.elementor-heading-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .elementor-heading-title {
+        font-size: 24px;
+    }
+    .e-grid.e-con-boxed.e-con {
+        padding: 15px;
+    }
+}
+
+/* General container styling */
+.elementor-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Text section styling */
+.text-editor {
+    margin-bottom: 20px;
+}
+
+.text-editor h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.text-editor p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    margin: 10px 0;
+}
+
+.text-primary {
+    color: #000;
+}
+
+.contact-link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+/* Map section styling */
+.map-section iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .text-editor h2 {
+        font-size: 20px;
+    }
+
+    .text-editor p {
+        font-size: 14px;
+    }
+}
+
+

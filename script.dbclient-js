@@ -1,0 +1,58 @@
+document.addEventListener("DOMContentLoaded", () => {
+    const swiper = new Swiper('.service-list-wrapper', {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        loop: true,
+        navigation: {
+            nextEl: '.st-button-next',
+            prevEl: '.st-button-prev',
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+        breakpoints: {
+            768: {
+                slidesPerView: 2,
+                spaceBetween: 20,
+            },
+            1024: {
+                slidesPerView: 3,
+                spaceBetween: 20,
+            },
+        },
+    });
+});
+
+
+//js for queries answer on button click
+// JavaScript to toggle accordion sections
+document.addEventListener('DOMContentLoaded', () => {
+    const headers = document.querySelectorAll('.accordion-header');
+
+    headers.forEach((header) => {
+        header.addEventListener('click', () => {
+            const collapse = header.nextElementSibling;
+
+            // Close any open accordion if multiple are not allowed
+            const openItems = document.querySelectorAll('.accordion-collapse.active');
+            openItems.forEach((openItem) => {
+                if (openItem !== collapse) {
+                    openItem.classList.remove('active');
+                }
+            });
+
+            // Toggle current accordion
+            collapse.classList.toggle('active');
+        });
+    });
+});
+
+
+document.addEventListener("DOMContentLoaded", () => {
+    const contactLink = document.querySelector(".contact-link");
+
+    contactLink.addEventListener("click", (e) => {
+        alert("Redirecting to WhatsApp for contact!");
+    });
+});
